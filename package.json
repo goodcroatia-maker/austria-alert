@@ -1,0 +1,10 @@
+{
+  "name": "austria-alert",
+  "version": "1.0.0",
+  "description": "Austria appointment alert bot",
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {
+    "node-fetch": "^2.6.7"
+  }
+}
